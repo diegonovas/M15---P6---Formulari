@@ -30,7 +30,8 @@
         }  
     </script>
     <div class="row justify-content-center mt-5 text-light">
-        <div class="col-md-7 col-lg-5">
+        <div class="col-md-7 col-lg-5 p-4 bg-dark bg-opacity-75 rounded-3 shadow-lg justify-content-center">
+            <h2 class="mb-4">Formulari de contacte</h2>
     <form id="formulari" onsubmit="cridaSubmit(event)">
         <div class="row">
             <div class="col">
@@ -43,7 +44,7 @@
             </div>
         </div>
 
-         <div class="mb-3">
+         <div class="mb-3 mt-3">
             <label class="form-label">Data de naixement</label>
             <input type="date" name="dataNaixement" class="form-control" required>
         </div>
@@ -72,7 +73,7 @@
                 Altres
             </label>
         </div>
-        <div class="mb-3">
+        <div class="mb-3 mt-3">
             <label for="inputState" class="form-label">Tipus d'informació</label>
             <select id="inputState" class="form-select">
                 <option selected>Selecciona el tipus d'informació</option>
@@ -81,14 +82,13 @@
                 <option>...</option>
             </select>
         </div>
-
         <div class="mb-3">
             <label for="exampleFormControlTextarea1" class="form-label">Comentaris</label>
             <textarea class="form-control" id="exampleFormControlTextarea1" rows="3"></textarea>
         </div>
-    <button type="submit" class="btn btn-primary">
-        Envia
-    </button>
+        <button type="submit" class="btn btn-primary">
+            Envia
+        </button>
         </div>
     </div>
 </body>
