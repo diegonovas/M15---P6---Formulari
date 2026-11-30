@@ -1,6 +1,6 @@
 function cridaSubmit(event) {
   event.preventDefault();
-  
+
   const nom = document.getElementById("nom").value;
   const dataNaixement = new Date(document.getElementById("dataNaixement").value);
   const avui = new Date();
